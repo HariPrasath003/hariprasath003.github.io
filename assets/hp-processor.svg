@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="350" viewBox="0 0 560 350" role="img" aria-labelledby="title">
+<title id="title">Isometric mainframe processor with HP monogram</title>
+
+<ellipse cx="280" cy="238" rx="184" ry="66" fill="#030509" fill-opacity=".6" stroke="#213852"/>
+<g fill="none" stroke="#294c72" stroke-width="1">
+<path d="M49 66h75l34 22m-73-9h40l22 14m364-27h-75l-34 22m73-9h-40l-22 14M49 273h75l45-27m-84 41h42l37-26m347 12h-75l-45-27m84 41h-42l-37-26"/>
+<path d="M280 36v35m0 216v27M102 121H58m444 0h-44" stroke-dasharray="2 5"/>
+</g>
+<g fill="none" stroke="#376c9b" stroke-width="1.3" class="orbit"><path d="M102 203 280 113l178 90-178 96Z" stroke-dasharray="5 7"/><path d="M75 203 280 96l205 107-205 111Z" opacity=".52"/></g>
+<g class="pulse">
+<path d="M118 172 280 91l162 81v28L280 285 118 200Z" fill="#081421" stroke="#4a78aa" stroke-width="1.3"/>
+<path d="M118 172 280 253l162-81M118 183l162 82 162-82M280 253v32" fill="none" stroke="#4877a5"/>
+<path d="M122 167 280 89l158 78-158 81z" fill="#102540" stroke="#73bded" stroke-width="1.5"/>
+<path d="M146 167 280 101l134 66-134 69z" fill="none" stroke="#477ca8"/>
+<g fill="none" stroke-width="1.25" opacity=".78"><path d="M109 145l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="43" cy="140" r="2" fill="#73bded"/><path d="M122 152l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="56" cy="147" r="2" fill="#73bded"/><path d="M135 159l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="69" cy="154" r="2" fill="#73bded"/><path d="M148 166l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="82" cy="161" r="2" fill="#73bded"/><path d="M161 173l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="95" cy="168" r="2" fill="#73bded"/><path d="M174 180l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="108" cy="175" r="2" fill="#73bded"/><path d="M187 187l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="121" cy="182" r="2" fill="#73bded"/><path d="M200 194l-14 8-28-13h-24" stroke="#4a7faa"/><circle cx="134" cy="189" r="2" fill="#73bded"/><path d="M451 145l14 8 28-13h24" stroke="#4a7faa"/><circle cx="517" cy="140" r="2" fill="#73bded"/><path d="M438 152l14 8 28-13h24" stroke="#4a7faa"/><circle cx="504" cy="147" r="2" fill="#73bded"/><path d="M425 159l14 8 28-13h24" stroke="#4a7faa"/><circle cx="491" cy="154" r="2" fill="#73bded"/><path d="M412 166l14 8 28-13h24" stroke="#4a7faa"/><circle cx="478" cy="161" r="2" fill="#73bded"/><path d="M399 173l14 8 28-13h24" stroke="#4a7faa"/><circle cx="465" cy="168" r="2" fill="#73bded"/><path d="M386 180l14 8 28-13h24" stroke="#4a7faa"/><circle cx="452" cy="175" r="2" fill="#73bded"/><path d="M373 187l14 8 28-13h24" stroke="#4a7faa"/><circle cx="439" cy="182" r="2" fill="#73bded"/><path d="M360 194l14 8 28-13h24" stroke="#4a7faa"/><circle cx="426" cy="189" r="2" fill="#73bded"/></g>
+<g fill="none" stroke="#548ebf" stroke-width="1.15">
+<path d="m158 164 122-61 122 61-122 62zm24 1 98-47 97 47-97 49z"/>
+<path d="m182 165 98 49m-66-64 19 10m86 17 20 10m6-43-17 8m-119 27 19-8"/>
+</g>
+<path d="m219 161 61-30 61 30v13l-61 32-61-32Z" fill="#08111f" stroke="#73bded" stroke-width="1.25"/>
+<path d="m219 161 61-30 61 30-61 32z" fill="#203f63" stroke="#b6e6ff" stroke-width="1.5"/>
+<path d="m242 161 38-18 38 18-38 19z" fill="#0d2035" stroke="#73bded"/>
+<path d="m261 162 19-9 19 9-19 9z" fill="#73bded" fill-opacity=".4" stroke="#b6e6ff"/>
+<path aria-label="HP" d="M0 0v12M0 6h8M8 0v12M14 12V0h5a3.25 3.25 0 0 1 0 6.5h-5" transform="translate(270 157) scale(.87 .8)" fill="none" stroke="#b6e6ff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M166 210l38 20m-33-8 33 17m155-10 35-19m-35 29 35-18" stroke="#477ca8" fill="none"/>
+</g>
+<g fill="#73bded"><circle cx="49" cy="66" r="2"/><circle cx="511" cy="66" r="2"/><circle cx="49" cy="273" r="2"/><circle cx="511" cy="273" r="2"/><circle cx="280" cy="314" r="2"/></g>
+</svg>

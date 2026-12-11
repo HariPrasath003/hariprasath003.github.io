@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>HP</title>
+  <rect x="1" y="1" width="38" height="38" rx="9" fill="#0c1422" stroke="#2b527b"/>
+  <path d="M9.5 12.5v15m8-15v15m-8-7.5h8M23 27.5v-15h4.3a4.1 4.1 0 0 1 0 8.2H23"
+        fill="none" stroke="#bceaff" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
